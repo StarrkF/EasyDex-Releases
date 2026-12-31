@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(M1--M4)-111111" alt="macOS Apple Silicon" />
   </a>
   <a href="./SECURITY.md">
-    <img src="https://img.shields.io/badge/Security-SHA256%20%2B%20Provenance-16a34a" alt="Security Verified" />
+    <img src="https://img.shields.io/badge/Security-SHA256%20%2B%20CI%20Audited-16a34a" alt="Security Verified" />
   </a>
 </p>
 
@@ -52,9 +52,9 @@ All official installers and `SHA256SUMS.txt` checksums are published on the [**R
 |---|---|---|---|
 | **Windows 10 / 11** | `x64` (64-bit) | NSIS Setup (`.exe`) | [**Download Windows Installer (.exe)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_x64-setup.exe) |
 | **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Disk Image (`.dmg`) | [**Download macOS Installer (.dmg)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_aarch64.dmg) |
-| **Checksums** | SHA-256 + Sigstore Provenance | `SHA256SUMS.txt` | [**View Checksums & Release Notes**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
+| **Checksums** | SHA-256 + CI Security Gate | `SHA256SUMS.txt` | [**View Checksums & Release Notes**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
 
-> Read [**SECURITY.md**](./SECURITY.md) for SHA-256 verification commands, GitHub Build Provenance (`gh attestation verify`), CSP network rules, and clipboard secret filtering details.
+> Read [**SECURITY.md**](./SECURITY.md) for SHA-256 verification commands, CI `cargo audit` & static safety checks, CSP network rules, and clipboard secret filtering details.
 
 ---
 
@@ -132,7 +132,7 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
    ```powershell
    Get-FileHash .\EasyDex_0.1.0_x64-setup.exe -Algorithm SHA256
    ```
-3. Run the installer. Because builds are signed via GitHub Provenance rather than a commercial Windows EV certificate, SmartScreen may show an initial prompt — click **More info → Run anyway**.
+3. Run the installer. Because independent builds do not carry a paid commercial Windows EV certificate, SmartScreen may show an initial prompt — click **More info → Run anyway** after verifying the SHA-256 hash.
 4. Press **`Alt + Space`** anywhere to open or hide EasyDex.
 
 #### macOS (Apple Silicon — macOS 13+)
@@ -168,9 +168,9 @@ Tüm resmi kurulum paketleri ve `SHA256SUMS.txt` doğrulama özetleri [**Release
 |---|---|---|---|
 | **Windows 10 / 11** | `x64` (64-bit) | NSIS Kurulum (`.exe`) | [**Windows Kurulum Paketi İndir (.exe)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_x64-setup.exe) |
 | **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Disk Kalıbı (`.dmg`) | [**macOS Kurulum Paketi İndir (.dmg)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_aarch64.dmg) |
-| **Doğrulama** | SHA-256 + Sigstore Kanıtı | `SHA256SUMS.txt` | [**SHA-256 Özetleri ve Sürüm Notları**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
+| **Doğrulama** | SHA-256 + CI Güvenlik Kapısı | `SHA256SUMS.txt` | [**SHA-256 Özetleri ve Sürüm Notları**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
 
-> SHA-256 doğrulama komutları, GitHub derleme kanıtı (`gh attestation verify`), CSP ağ kuralları ve pano sır filtreleme detayları için [**SECURITY.md**](./SECURITY.md) dosyasını inceleyebilirsiniz.
+> SHA-256 doğrulama komutları, CI `cargo audit` güvenlik kontrolleri, CSP ağ kuralları ve pano sır filtreleme detayları için [**SECURITY.md**](./SECURITY.md) dosyasını inceleyebilirsiniz.
 
 ---
 
@@ -244,7 +244,7 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
    ```powershell
    Get-FileHash .\EasyDex_0.1.0_x64-setup.exe -Algorithm SHA256
    ```
-3. Kurulumu çalıştırın. Ticari EV sertifikası yerine GitHub derleme kanıtı kullanıldığı için Windows SmartScreen uyarısı çıkarsa **Ek bilgi (More info) → Yine de çalıştır (Run anyway)** seçeneğine tıklayın.
+3. Kurulumu çalıştırın. Ücretli ticari EV sertifikası bulunmadığı için Windows SmartScreen uyarısı çıkarsa SHA-256 özetini doğruladıktan sonra **Ek bilgi (More info) → Yine de çalıştır (Run anyway)** seçeneğine tıklayın.
 4. Her yerden **`Alt + Space`** ile EasyDex'i açıp gizleyebilirsiniz.
 
 #### macOS (Apple Silicon — macOS 13+)

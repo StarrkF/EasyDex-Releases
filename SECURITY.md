@@ -8,7 +8,7 @@
 
 ## English
 
-EasyDex is distributed as precompiled binaries through [StarrkF/EasyDex-Releases](https://github.com/StarrkF/EasyDex-Releases). Because the source repository is private, every public release ships with verifiable cryptographic build provenance, SHA-256 checksums, and automated CI security gate results.
+EasyDex is distributed as precompiled binaries through [StarrkF/EasyDex-Releases](https://github.com/StarrkF/EasyDex-Releases). Because the source repository is private, every public release is built exclusively on ephemeral GitHub-hosted runners and ships with `SHA256SUMS.txt` checksums plus automated CI security gate results.
 
 ### 1. Local Data Residency & Zero Telemetry
 
@@ -58,7 +58,7 @@ Every release tag goes through an automated GitHub Actions security gate before 
 
 ### 6. How to Verify Your Download
 
-Every GitHub Release includes `SHA256SUMS.txt` and a cryptographic **GitHub Build Provenance Attestation** (Sigstore OIDC), proving the binary was compiled directly on GitHub-hosted runners without local tampering.
+Every GitHub Release is compiled directly on clean, ephemeral GitHub-hosted runners (never built manually on a developer machine) and publishes `SHA256SUMS.txt` alongside the SHA-256 checksum table in the Release Notes.
 
 #### A. Verify SHA-256 Checksum
 
@@ -74,17 +74,7 @@ shasum -a 256 EasyDex_0.1.0_aarch64.dmg
 
 Compare the printed hash with the value listed in `SHA256SUMS.txt` on the Release page.
 
-#### B. Verify GitHub Build Provenance (Optional, via GitHub CLI)
-
-```bash
-gh attestation verify EasyDex_0.1.0_x64-setup.exe --owner StarrkF
-# or on macOS:
-gh attestation verify EasyDex_0.1.0_aarch64.dmg --owner StarrkF
-```
-
-A passing check confirms the binary's exact SHA-256 digest was signed by GitHub Actions during the build workflow.
-
-#### C. Note on Windows SmartScreen & macOS Gatekeeper
+#### B. Note on Windows SmartScreen & macOS Gatekeeper
 
 Independent builds distributed without a paid EV/Apple Developer code-signing certificate trigger an initial OS prompt on first install:
 - **Windows:** Click **More info → Run anyway** after verifying the SHA-256 hash above.
@@ -100,7 +90,7 @@ If you discover a security issue in EasyDex, please open an issue labeled `secur
 
 ## Türkçe
 
-EasyDex, derlenmiş kurulum paketleri olarak [StarrkF/EasyDex-Releases](https://github.com/StarrkF/EasyDex-Releases) üzerinden dağıtılır. Kaynak kod deposu kapalı olduğundan, yayınlanan her sürüm kriptografik GitHub derleme kanıtı (Build Provenance), `SHA256SUMS.txt` özet dosyası ve otomatik CI güvenlik kontrol çıktılarıyla birlikte sunulur.
+EasyDex, derlenmiş kurulum paketleri olarak [StarrkF/EasyDex-Releases](https://github.com/StarrkF/EasyDex-Releases) üzerinden dağıtılır. Kaynak kod deposu kapalı olduğundan, yayınlanan her sürüm yalnızca el değmemiş geçici GitHub Actions sunucularında derlenir ve `SHA256SUMS.txt` özet dosyası ile otomatik CI güvenlik kontrol çıktılarıyla birlikte sunulur.
 
 ### 1. Yerel Veri Saklama ve Sıfır Telemetri
 
@@ -141,7 +131,7 @@ Diğer tüm modüller (uygulama ve dosya arama, Office/PDF/arşiv/kod Quick Look
 
 ### 5. İndirdiğiniz Paketi Doğrulama
 
-Her sürümde `SHA256SUMS.txt` özeti ve paketin doğrudan GitHub sunucularında el değmeden derlendiğini kanıtlayan **GitHub Build Provenance Attestation** kaydı yer alır.
+Her sürüm yerel bir bilgisayarda değil, doğrudan temiz GitHub Actions sunucularında otomatik derlenir ve `SHA256SUMS.txt` özetiyle yayınlanır.
 
 #### A. SHA-256 Özeti Doğrulama
 
@@ -157,15 +147,7 @@ shasum -a 256 EasyDex_0.1.0_aarch64.dmg
 
 Çıkan değeri Release sayfasındaki `SHA256SUMS.txt` dosyasıyla karşılaştırabilirsiniz.
 
-#### B. GitHub Derleme Kanıtı (Build Provenance) Doğrulama
-
-```bash
-gh attestation verify EasyDex_0.1.0_x64-setup.exe --owner StarrkF
-# veya macOS için:
-gh attestation verify EasyDex_0.1.0_aarch64.dmg --owner StarrkF
-```
-
-#### C. Windows SmartScreen ve macOS Gatekeeper Notu
+#### B. Windows SmartScreen ve macOS Gatekeeper Notu
 
 Ücretli kurumsal kod imzalama sertifikası kullanmayan bağımsız masaüstü uygulamalarında ilk kurulumda işletim sistemi onayı çıkar:
 - **Windows:** SHA-256 değerini doğruladıktan sonra **Ek bilgi (More info) → Yine de çalıştır (Run anyway)** seçeneğine tıklayın.
