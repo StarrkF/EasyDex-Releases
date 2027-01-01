@@ -51,7 +51,7 @@ All official installers and `SHA256SUMS.txt` checksums are published on the [**R
 | Platform | Architecture | Package | Direct Link |
 |---|---|---|---|
 | **Windows 10 / 11** | `x64` (64-bit) | NSIS Setup (`.exe`) | [**Download Windows Installer (.exe)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_x64-setup.exe) |
-| **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Disk Image (`.dmg`) | [**Download macOS Installer (.dmg)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_aarch64.dmg) |
+| **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Homebrew Cask | [**Install via Homebrew (One-Line)**](#macos-install-en) |
 | **Checksums** | SHA-256 + CI Security Gate | `SHA256SUMS.txt` | [**View Checksums & Release Notes**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
 
 > Read [**SECURITY.md**](./SECURITY.md) for SHA-256 verification commands, CI `cargo audit` & static safety checks, CSP network rules, and clipboard secret filtering details.
@@ -135,6 +135,8 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
 3. Run the installer. Because independent builds do not carry a paid commercial Windows EV certificate, SmartScreen may show an initial prompt — click **More info → Run anyway** after verifying the SHA-256 hash.
 4. Press **`Alt + Space`** anywhere to open or hide EasyDex.
 
+<a id="macos-install-en"></a>
+
 #### macOS (Apple Silicon — macOS 13+)
 
 **Option 1 — Homebrew One-Line Install (Recommended):**
@@ -175,7 +177,7 @@ Tüm resmi kurulum paketleri ve `SHA256SUMS.txt` doğrulama özetleri [**Release
 | Platform | Mimari | Paket Türü | İndirme Bağlantısı |
 |---|---|---|---|
 | **Windows 10 / 11** | `x64` (64-bit) | NSIS Kurulum (`.exe`) | [**Windows Kurulum Paketi İndir (.exe)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_x64-setup.exe) |
-| **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Disk Kalıbı (`.dmg`) | [**macOS Kurulum Paketi İndir (.dmg)**](https://github.com/StarrkF/EasyDex-Releases/releases/latest/download/EasyDex_0.1.0_aarch64.dmg) |
+| **macOS 13+** | `aarch64` (Apple Silicon M1–M4) | Homebrew Cask | [**Homebrew ile Tek Satırda Kur**](#macos-install-tr) |
 | **Doğrulama** | SHA-256 + CI Güvenlik Kapısı | `SHA256SUMS.txt` | [**SHA-256 Özetleri ve Sürüm Notları**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) |
 
 > SHA-256 doğrulama komutları, CI `cargo audit` güvenlik kontrolleri, CSP ağ kuralları ve pano sır filtreleme detayları için [**SECURITY.md**](./SECURITY.md) dosyasını inceleyebilirsiniz.
@@ -254,6 +256,8 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
    ```
 3. Kurulumu çalıştırın. Ücretli ticari EV sertifikası bulunmadığı için Windows SmartScreen uyarısı çıkarsa SHA-256 özetini doğruladıktan sonra **Ek bilgi (More info) → Yine de çalıştır (Run anyway)** seçeneğine tıklayın.
 4. Her yerden **`Alt + Space`** ile EasyDex'i açıp gizleyebilirsiniz.
+
+<a id="macos-install-tr"></a>
 
 #### macOS (Apple Silicon — macOS 13+)
 
