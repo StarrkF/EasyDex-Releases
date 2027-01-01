@@ -136,6 +136,15 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
 4. Press **`Alt + Space`** anywhere to open or hide EasyDex.
 
 #### macOS (Apple Silicon — macOS 13+)
+
+**Option 1 — Homebrew (Recommended, no Gatekeeper prompt):**
+```bash
+brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
+brew install --cask easydex
+```
+To update later: `brew upgrade --cask easydex`
+
+**Option 2 — Manual `.dmg` Installer:**
 1. Download `EasyDex_0.1.0_aarch64.dmg` from [**Releases**](https://github.com/StarrkF/EasyDex-Releases/releases/latest).
 2. *(Optional)* Verify SHA-256 in Terminal:
    ```bash
@@ -248,6 +257,15 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
 4. Her yerden **`Alt + Space`** ile EasyDex'i açıp gizleyebilirsiniz.
 
 #### macOS (Apple Silicon — macOS 13+)
+
+**1. Yöntem — Homebrew (Önerilen, Gatekeeper uyarısı çıkmaz):**
+```bash
+brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
+brew install --cask easydex
+```
+Güncellemek için: `brew upgrade --cask easydex`
+
+**2. Yöntem — Manuel `.dmg` Kurulumu:**
 1. [**Releases**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) sayfasından `EasyDex_0.1.0_aarch64.dmg` paketini indirin.
 2. *(İsteğe bağlı)* Terminal'de SHA-256 özetini doğrulayın:
    ```bash
