@@ -140,7 +140,8 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
 **Option 1 — Homebrew (Recommended, no Gatekeeper prompt):**
 ```bash
 brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
-brew install --cask easydex
+brew trust starrkf/easydex-releases
+brew install --cask --no-quarantine easydex
 ```
 To update later: `brew upgrade --cask easydex`
 
@@ -261,7 +262,8 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
 **1. Yöntem — Homebrew (Önerilen, Gatekeeper uyarısı çıkmaz):**
 ```bash
 brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
-brew install --cask easydex
+brew trust starrkf/easydex-releases
+brew install --cask --no-quarantine easydex
 ```
 Güncellemek için: `brew upgrade --cask easydex`
 
