@@ -137,14 +137,11 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
 
 #### macOS (Apple Silicon — macOS 13+)
 
-**Option 1 — Homebrew (Recommended):**
+**Option 1 — Homebrew One-Line Install (Recommended):**
 ```bash
-brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
-brew trust starrkf/easydex-releases
-brew install --cask easydex
-xattr -cr /Applications/EasyDex.app
+brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases && brew trust starrkf/easydex-releases && brew install --cask easydex && xattr -cr /Applications/EasyDex.app && open -a EasyDex
 ```
-To update later: `brew upgrade --cask easydex`
+To update later: `brew upgrade --cask easydex && xattr -cr /Applications/EasyDex.app`
 
 **Option 2 — Manual `.dmg` Installer:**
 1. Download `EasyDex_0.1.0_aarch64.dmg` from [**Releases**](https://github.com/StarrkF/EasyDex-Releases/releases/latest).
@@ -260,14 +257,11 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
 
 #### macOS (Apple Silicon — macOS 13+)
 
-**1. Yöntem — Homebrew (Önerilen):**
+**1. Yöntem — Homebrew Tek Satırda Kurulum (Önerilen):**
 ```bash
-brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
-brew trust starrkf/easydex-releases
-brew install --cask easydex
-xattr -cr /Applications/EasyDex.app
+brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases && brew trust starrkf/easydex-releases && brew install --cask easydex && xattr -cr /Applications/EasyDex.app && open -a EasyDex
 ```
-Güncellemek için: `brew upgrade --cask easydex`
+Güncellemek için: `brew upgrade --cask easydex && xattr -cr /Applications/EasyDex.app`
 
 **2. Yöntem — Manuel `.dmg` Kurulumu:**
 1. [**Releases**](https://github.com/StarrkF/EasyDex-Releases/releases/latest) sayfasından `EasyDex_0.1.0_aarch64.dmg` paketini indirin.
