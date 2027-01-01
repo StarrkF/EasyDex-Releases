@@ -137,11 +137,12 @@ Most desktop launchers trade off platform support, memory usage, or privacy: Ele
 
 #### macOS (Apple Silicon — macOS 13+)
 
-**Option 1 — Homebrew (Recommended, no Gatekeeper prompt):**
+**Option 1 — Homebrew (Recommended):**
 ```bash
 brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
 brew trust starrkf/easydex-releases
-brew install --cask --no-quarantine easydex
+brew install --cask easydex
+xattr -cr /Applications/EasyDex.app
 ```
 To update later: `brew upgrade --cask easydex`
 
@@ -259,11 +260,12 @@ Mevcut başlatıcıların çoğu platform desteği, bellek tüketimi veya gizlil
 
 #### macOS (Apple Silicon — macOS 13+)
 
-**1. Yöntem — Homebrew (Önerilen, Gatekeeper uyarısı çıkmaz):**
+**1. Yöntem — Homebrew (Önerilen):**
 ```bash
 brew tap starrkf/easydex-releases https://github.com/StarrkF/EasyDex-Releases
 brew trust starrkf/easydex-releases
-brew install --cask --no-quarantine easydex
+brew install --cask easydex
+xattr -cr /Applications/EasyDex.app
 ```
 Güncellemek için: `brew upgrade --cask easydex`
 

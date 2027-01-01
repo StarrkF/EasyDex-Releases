@@ -11,6 +11,12 @@ cask "easydex" do
 
   app "EasyDex.app"
 
+  caveats <<~EOS
+    Because EasyDex is not notarized with a paid Apple Developer certificate,
+    clear the Gatekeeper quarantine attribute once before first launch:
+      xattr -cr /Applications/EasyDex.app
+  EOS
+
   zap trash: [
     "~/Library/Application Support/com.easydex.desktop",
     "~/Library/Caches/com.easydex.desktop",
